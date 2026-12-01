@@ -6612,7 +6612,8 @@ export const MetadataSortFieldSchema = {
         'created_at',
         'updated_at',
         'file_count',
-        'score'
+        'score',
+        'random'
     ],
     title: 'MetadataSortField'
 } as const;
