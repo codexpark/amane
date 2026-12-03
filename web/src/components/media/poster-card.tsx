@@ -96,7 +96,7 @@ export const PosterCard = memo(function PosterCard({
                         color="var(--mantine-color-yellow-4)"
                         fill="var(--mantine-color-yellow-4)"
                       />
-                      <OverlayChipLabel>{item.score.toFixed(2)}</OverlayChipLabel>
+                      <OverlayChipLabel>{Math.round(item.score * 10) / 10}</OverlayChipLabel>
                     </OverlayChip>
                   )}
                 </>

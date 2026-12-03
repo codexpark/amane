@@ -171,7 +171,7 @@ const MetaTableRow = memo(function MetaTableRow({
       <Table.Td style={CELL_OVERFLOW} visibleFrom={COLUMN_VISIBLE_FROM.score}>
         {item.score != null && (
           <Badge variant="light" color="yellow">
-            {item.score.toFixed(2)}
+            {Math.round(item.score * 10) / 10}
           </Badge>
         )}
       </Table.Td>
